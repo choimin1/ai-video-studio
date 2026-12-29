@@ -1,0 +1,3 @@
+PASS: local browser: actual uploaded video, SRT reference, Whisper, scenes, quality, captioned video metadata.
+PASS: static file view, scene seek, upload disabled.
+PASS: responsive mobile width. No JS page errors in desktop flow.

@@ -1,0 +1,4 @@
+[1798557913.737655] [a0587d625e9b:6    :f]        vfs_fuse.c:413  UCX  ERROR failed to create VFS socket: Operation not permitted
+PASS: FastAPI upload -> async job -> real Whisper/OpenCV result -> SRT, VTT, MP4, thumbnails downloads.
+PASS: corrupt video safe failure.
+Actual upload measured report: {"source": "whisper", "quality": {"cue_count": 4, "cue_valid": true, "wer": 0.0, "cut_eval": null, "timings": {"probe": 0.291, "normalize": 2.521, "audio": 0.207, "asr": 3.322, "scenes": 0.56, "thumbs": 1.475, "summary": 0.0, "render": 2.773}, "elapsed_sec": 11.153}, "scene_backend": "OpenCV"}

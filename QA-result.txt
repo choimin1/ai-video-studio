@@ -1,0 +1,38 @@
+test_cross_origin (test_pipeline.APITest.test_cross_origin) ... ok
+test_extension (test_pipeline.APITest.test_extension) ... ok
+test_health (test_pipeline.APITest.test_health) ... ok
+test_invalid_mode (test_pipeline.APITest.test_invalid_mode) ... ok
+test_job_not_found (test_pipeline.APITest.test_job_not_found) ... ok
+test_loopback_host (test_pipeline.APITest.test_loopback_host) ... ok
+test_missing_srt (test_pipeline.APITest.test_missing_srt) ... ok
+test_unknown_artifact (test_pipeline.APITest.test_unknown_artifact) ... ok
+test_actual_scene_detection (test_pipeline.PipelineTest.test_actual_scene_detection) ... ok
+test_cut_matching (test_pipeline.PipelineTest.test_cut_matching) ... ok
+test_cut_one_to_one (test_pipeline.PipelineTest.test_cut_one_to_one) ... ok
+test_empty_summary (test_pipeline.PipelineTest.test_empty_summary) ... ok
+test_llm_bad_evidence (test_pipeline.PipelineTest.test_llm_bad_evidence) ... ok
+test_llm_missing_key (test_pipeline.PipelineTest.test_llm_missing_key) ... ok
+test_llm_valid_mock (test_pipeline.PipelineTest.test_llm_valid_mock) ... ok
+test_local_summary (test_pipeline.PipelineTest.test_local_summary) ... ok
+test_probe_actual_video (test_pipeline.PipelineTest.test_probe_actual_video) ... ok
+test_srt_bad_time (test_pipeline.PipelineTest.test_srt_bad_time) ... ok
+test_srt_beyond_duration (test_pipeline.PipelineTest.test_srt_beyond_duration) ... ok
+test_srt_overlap (test_pipeline.PipelineTest.test_srt_overlap) ... ok
+test_srt_parse (test_pipeline.PipelineTest.test_srt_parse) ... ok
+test_timestamp_roundtrip (test_pipeline.PipelineTest.test_timestamp_roundtrip) ... ok
+test_vtt_punctuation (test_pipeline.PipelineTest.test_vtt_punctuation) ... ok
+test_wer_edit (test_pipeline.PipelineTest.test_wer_edit) ... ok
+test_wer_empty (test_pipeline.PipelineTest.test_wer_empty) ... ok
+test_wer_exact (test_pipeline.PipelineTest.test_wer_exact) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 1.508s
+
+OK
+[1798557913.737655] [a0587d625e9b:6    :f]        vfs_fuse.c:413  UCX  ERROR failed to create VFS socket: Operation not permitted
+PASS: FastAPI upload -> async job -> real Whisper/OpenCV result -> SRT, VTT, MP4, thumbnails downloads.
+PASS: corrupt video safe failure.
+Actual upload measured report: {"source": "whisper", "quality": {"cue_count": 4, "cue_valid": true, "wer": 0.0, "cut_eval": null, "timings": {"probe": 0.291, "normalize": 2.521, "audio": 0.207, "asr": 3.322, "scenes": 0.56, "thumbs": 1.475, "summary": 0.0, "render": 2.773}, "elapsed_sec": 11.153}, "scene_backend": "OpenCV"}
+PASS: local browser: actual uploaded video, SRT reference, Whisper, scenes, quality, captioned video metadata.
+PASS: static file view, scene seek, upload disabled.
+PASS: responsive mobile width. No JS page errors in desktop flow.
